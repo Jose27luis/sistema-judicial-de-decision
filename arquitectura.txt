@@ -1,0 +1,103 @@
+ backend/
+  │
+  ├── app/
+  │   ├── __init__.py
+  │   │
+  │   ├── core/                          # Configuración central
+  │   │   ├── __init__.py
+  │   │   ├── config.py                  # Variables de entorno y configuración
+  │   │   ├── security.py                # Funciones de seguridad (hash, JWT)
+  │   │   └── dependencies.py            # Dependencias compartidas
+  │   │
+  │   ├── database/                      # Capa de base de datos
+  │   │   ├── __init__.py
+  │   │   ├── connection.py              # Configuración de conexión
+  │   │   ├── base.py                    # Base declarativa
+  │   │   └── session.py                 # Gestión de sesiones
+  │   │
+  │   ├── models/                        # Modelos de datos (SQLAlchemy)
+  │   │   ├── __init__.py
+  │   │   ├── user.py                    # Modelo Usuario
+  │   │   ├── case.py                    # Modelo Caso Legal
+  │   │   ├── rule.py                    # Modelo Regla Legal
+  │   │   ├── decision.py                # Modelo Decisión
+  │   │   ├── fact.py                    # Modelo Hecho Legal
+  │   │   └── audit.py                   # Modelo Auditoría
+  │   │
+  │   ├── schemas/                       # Schemas Pydantic (validación)
+  │   │   ├── __init__.py
+  │   │   ├── user.py                    # Schemas de usuario
+  │   │   ├── case.py                    # Schemas de caso
+  │   │   ├── rule.py                    # Schemas de regla
+  │   │   ├── decision.py                # Schemas de decisión
+  │   │   ├── auth.py                    # Schemas de autenticación
+  │   │   └── expert_system.py           # Schemas del sistema experto
+  │   │
+  │   ├── api/                           # Endpoints de la API
+  │   │   ├── __init__.py
+  │   │   ├── deps.py                    # Dependencias de API
+  │   │   │
+  │   │   └── v1/                        # API versión 1
+  │   │       ├── __init__.py
+  │   │       ├── router.py              # Router principal v1
+  │   │       │
+  │   │       └── endpoints/
+  │   │           ├── __init__.py
+  │   │           ├── auth.py            # Login, registro, tokens
+  │   │           ├── users.py           # CRUD usuarios
+  │   │           ├── cases.py           # CRUD casos legales
+  │   │           ├── rules.py           # CRUD reglas legales
+  │   │           ├── expert_system.py   # Análisis y decisiones
+  │   │           ├── decisions.py       # Consulta de decisiones
+  │   │           └── reports.py         # Reportes y estadísticas
+  │   │
+  │   ├── services/                      # Lógica de negocio
+  │   │   ├── __init__.py
+  │   │   ├── auth_service.py            # Lógica de autenticación
+  │   │   ├── user_service.py            # Lógica de usuarios
+  │   │   ├── case_service.py            # Lógica de casos
+  │   │   ├── rule_service.py            # Lógica de reglas
+  │   │   └── decision_service.py        # Lógica de decisiones
+  │   │
+  │   ├── expert_system/                 # Motor de inferencia
+  │   │   ├── __init__.py
+  │   │   ├── engine.py                  # Motor forward chaining
+  │   │   ├── rule_evaluator.py          # Evaluador de reglas
+  │   │   ├── fact_manager.py            # Gestor de hechos
+  │   │   ├── inference.py               # Lógica de inferencia
+  │   │   └── explainer.py               # Generador de explicaciones
+  │   │
+  │   ├── repositories/                  # Acceso a datos (patrón Repository)
+  │   │   ├── __init__.py
+  │   │   ├── base.py                    # Repository base
+  │   │   ├── user_repository.py         # Repository de usuarios
+  │   │   ├── case_repository.py         # Repository de casos
+  │   │   ├── rule_repository.py         # Repository de reglas
+  │   │   └── decision_repository.py     # Repository de decisiones
+  │   │
+  │   ├── utils/                         # Utilidades
+  │   │   ├── __init__.py
+  │   │   ├── validators.py              # Validadores personalizados
+  │   │   ├── formatters.py              # Formateadores de datos
+  │   │   └── constants.py               # Constantes del sistema
+  │   │
+  │   └── middleware/                    # Middlewares
+  │       ├── __init__.py
+  │       ├── auth_middleware.py         # Middleware de autenticación
+  │       ├── error_handler.py           # Manejador de errores
+  │       └── logging_middleware.py      # Middleware de logging
+  │
+  ├── tests/                             # Tests
+  │   ├── __init__.py
+  │   ├── test_auth.py
+  │   ├── test_cases.py
+  │   ├── test_expert_system.py
+  │   └── test_rules.py
+  │
+  ├── alembic/                           # Migraciones de BD
+  │   └── versions/
+  │
+  ├── main.py                            # Punto de entrada FastAPI
+  ├── requirements.txt                   # Dependencias
+  ├── .env                               # Variables de entorno
+  └── alembic.ini                        # Configuración Alembic

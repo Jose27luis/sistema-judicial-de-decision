@@ -1,0 +1,145 @@
+ FUNCIONALIDADES PENDIENTES
+
+  1. Sistema de Solicitudes Completo
+
+  - ❌ Ver Solicitudes (Admin): Panel para gestionar solicitudes recibidas
+  - ❌ Mis Solicitudes (Usuarios): Historial de solicitudes enviadas
+  - ❌ Notificaciones: Alertas cuando hay respuestas a solicitudes
+
+  2. Módulos Específicos por Rol
+
+  Para Jueces:
+  - ❌ Sentencias - Dictar y gestionar sentencias
+  - ❌ Evaluación psicológica de casos
+  - ❌ Asignación automática de casos
+
+  Para Abogados:
+  - ❌ Gestión de documentos (upload/download)
+  - ❌ Historial completo de casos
+  - ❌ Generación de informes
+
+  Para Asistentes:
+  - ❌ Consultas al sistema experto
+  - ❌ Acceso de solo lectura a documentos
+  - ❌ Ayuda en documentación
+
+  3. Motor de Inferencia - Mejoras
+
+  - ❌ Explicabilidad detallada (XAI - Explainable AI)
+  - ❌ Visualización de árbol de decisión
+  - ❌ Comparación lado a lado de casos similares
+  - ❌ Histórico de precisión del motor
+
+  4. Gestión de Casos Avanzada
+
+  - ❌ Workflow de casos: Estados del proceso legal
+  - ❌ Calendario de audiencias
+  - ❌ Seguimiento de plazos legales
+  - ❌ Notificaciones de vencimientos
+
+  5. Sistema de Documentos
+
+  - ❌ Upload de archivos (PDF, Word, imágenes)
+  - ❌ Clasificación automática de documentos
+  - ❌ OCR para escaneo de documentos físicos
+  - ❌ Versionado de documentos
+  - ❌ Firma digital
+
+  6. Reportes y Estadísticas
+
+  - ❌ Dashboard con métricas del sistema
+  - ❌ Reportes de casos por tipo
+  - ❌ Estadísticas de sentencias
+  - ❌ Tiempo promedio de resolución
+  - ❌ Exportación a PDF/Excel
+
+  7. Búsqueda Avanzada
+
+  - ❌ Búsqueda por múltiples criterios
+  - ❌ Filtros combinados
+  - ❌ Búsqueda semántica en casos
+  - ❌ Historial de búsquedas
+
+  8. Sistema de Notificaciones
+
+  - ❌ Notificaciones en tiempo real (WebSockets)
+  - ❌ Email notifications
+  - ❌ Centro de notificaciones en UI
+  - ❌ Configuración de preferencias
+
+  9. Auditoría y Logs
+
+  - ❌ Registro de todas las acciones
+  - ❌ Trazabilidad de cambios en casos
+  - ❌ Logs de acceso al sistema
+  - ❌ Exportación de logs para compliance
+
+  10. Seguridad Adicional
+
+  - ❌ Autenticación de dos factores (2FA)
+  - ❌ Recuperación de contraseña por email
+  - ❌ Políticas de contraseñas robustas
+  - ❌ Sesiones concurrentes limitadas
+  - ❌ Encriptación de datos sensibles
+
+  11. Testing
+
+  - ❌ Tests unitarios (backend)
+  - ❌ Tests de integración
+  - ❌ Tests E2E (frontend)
+  - ❌ Coverage mínimo del 80%
+
+  12. Integración con Servicios Externos
+
+  - ❌ Integración con RENIEC (validación identidad)
+  - ❌ Conexión con Poder Judicial
+  - ❌ Servicio de mensajería (SMS/Email)
+  - ❌ Almacenamiento en la nube (AWS S3, Azure)
+
+  13. Base de Conocimiento Legal
+
+  - ❌ Repositorio de leyes y normativas
+  - ❌ Jurisprudencia actualizada
+  - ❌ Búsqueda en base legal
+  - ❌ Citación automática de artículos
+
+  14. Mejoras UX/UI
+
+  - ❌ Tutorial/Onboarding para nuevos usuarios
+  - ❌ Modo oscuro
+  - ❌ Responsive completo (mobile)
+  - ❌ Accesibilidad (WCAG 2.1)
+  - ❌ Internacionalización (i18n)
+
+  15. Backup y Recuperación
+
+  - ❌ Backups automáticos de BD
+  - ❌ Plan de recuperación ante desastres
+  - ❌ Versionado de configuraciones
+
+  ---
+  📊 PRIORIZACIÓN SUGERIDA
+
+  Alta Prioridad (Funcionalidad Core)
+
+  1. Ver/Gestionar Solicitudes (Admin + Usuario)
+  2. Sistema de Documentos básico
+  3. Workflow completo de casos
+  4. Reportes básicos
+  5. Búsqueda avanzada
+
+  Media Prioridad (Mejoras)
+
+  6. Notificaciones en tiempo real
+  7. Mejoras al motor de inferencia (explicabilidad)
+  8. Auditoría y logs
+  9. Tests automatizados
+  10. Recuperación de contraseña
+
+  Baja Prioridad (Nice to have)
+
+  11. Integración con servicios externos
+  12. Base de conocimiento legal
+  13. 2FA
+  14. Internacionalización
+  15. Modo oscuro

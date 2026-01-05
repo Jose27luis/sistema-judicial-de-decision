@@ -1,0 +1,15 @@
+ Tecnologías Implementadas:
+  - Backend: FastAPI + SQLAlchemy + MySQL
+  - Frontend: React 18 + Axios
+  - Enfoque IA: CBR (Case-Based Reasoning) - Razonamiento Basado en Casos
+  - Autenticación: JWT con bcrypt
+  - Roles: Admin, Juez, Abogado, Asistente
+ Funcionalidades Implementadas:
+  ✅ Sistema de autenticación y autorización por roles
+✅ Gestión completa de casos de familia
+✅ Motor de inferencia CBR con
+  similitud ponderada
+✅ Módulo de sentencias para jueces
+✅ Evaluaciones psicológicas✅ Gestión de documentos
+✅ Consultas al sistema experto
+✅ Estadísticas de casos
